@@ -2,7 +2,7 @@
 
 Minimal, self-contained, wearable personal storage. Open hardware and firmware (licence pending).
 
-**Status (8 Nov 2026): planning. Nothing is implemented or hardware-tested yet.**
+**Status (8 Nov 2026): firmware written and compiles; not yet tested on hardware. See [firmware/README.md](firmware/README.md).**
 
 ## Vision
 Carry useful digital storage everywhere, worn as a bracelet or built into an everyday accessory. Collect, transfer, access and back up files from any phone or computer, through a browser, with no app.
@@ -22,6 +22,7 @@ USB mass storage (S3), battery, BLE discovery, automatic phone backup, encryptio
 
 ## Docs
 - [Roadmap and task owners](docs/roadmap.md)
+- [Firmware build/flash](firmware/README.md), [API](docs/api.md), [Measurement guide](docs/measurement.md)
 - [Decisions](docs/decisions.md)
 - [Test plan](docs/test-plan.md) and [data templates](data/)
 - [Session log](docs/session-log.md)

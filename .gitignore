@@ -3,3 +3,7 @@ config.local.*
 *.part
 .pio/
 build/
+firmware/include/config.h
+firmware/.pio/
+__pycache__/
+*.pyc

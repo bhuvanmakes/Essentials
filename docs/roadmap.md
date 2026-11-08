@@ -1,5 +1,13 @@
 # Roadmap: Pilot 1 by 30 Nov, open source ~3 Dec 2026
 
+## Status (8 Nov 2026)
+- Task 5 firmware spec: done (firmware/README.md, docs/api.md).
+- Tasks 7, 8, 9 software: **implemented and compiled, host unit tests pass. NOT tested on a device.** Needs Bhuvan to flash and test.
+- Task 3 wiring: example pins in config, **pending board photos/pinout check**.
+- Device test runner + measurement guide ready (tools/, docs/measurement.md).
+- Pilot 1 is **not** achieved yet.
+
+
 Owners: **B** = Bhuvan (hardware, real tests), **A** = Assistant (docs, design, code support), **J** = joint.
 Firmware coding by A starts only after Bhuvan's explicit go-ahead.
 Assumptions: parts arrive by 14 Nov; Bhuvan has ~5–7 h/week. Last 2–3 days are buffer.
