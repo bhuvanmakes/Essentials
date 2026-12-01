@@ -1,8 +1,12 @@
 # Essentials, An on body edc storage option
 
-Minimal, self-contained, wearable personal storage. Open hardware and firmware (licence pending).
+Minimal, self-contained, wearable personal storage. Open hardware and firmware, under the [MIT License](LICENSE).
 
-**Status (8 Nov 2026): firmware written and compiles; not yet tested on hardware. See [firmware/README.md](firmware/README.md).**
+This is the canonical repository: [bhuvanmakes/Essentials](https://github.com/bhuvanmakes/Essentials). It replaces the retired `bhuvanbagwe/Essentials-An-on-body-edc-storage-option` URL.
+
+**Status (8 Nov 2026): firmware written and compiles; not yet tested on hardware. See [firmware/README.md](firmware/README.md).** The default branch includes the Pilot 1 firmware from `feature/pilot1-firmware`.
+
+Wi-Fi AP passwords are **not** stored in this repository. Copy `firmware/include/config.example.h` to `firmware/include/config.h` (gitignored) and set your own SSID and a strong password before flashing.
 
 ## Vision
 Carry useful digital storage everywhere, worn as a bracelet or built into an everyday accessory. Collect, transfer, access and back up files from any phone or computer, through a browser, with no app.
